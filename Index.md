@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) - *Easy*
+
+## Sql
+- [Combine Two Tables](./LeetCode/Easy/Combine%20Two%20Tables) - *Easy*
