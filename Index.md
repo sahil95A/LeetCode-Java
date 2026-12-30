@@ -11,5 +11,6 @@ All solved problems organized by pattern/category.
 - [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) - *Easy*
 
 ## Sql
+- [Duplicate Emails](./LeetCode/Easy/Duplicate%20Emails) - *Easy*
 - [Employees Earning More Than Their Managers](./LeetCode/Easy/Employees%20Earning%20More%20Than%20Their%20Managers) - *Easy*
 - [Combine Two Tables](./LeetCode/Easy/Combine%20Two%20Tables) - *Easy*
